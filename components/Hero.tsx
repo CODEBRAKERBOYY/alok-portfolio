@@ -53,7 +53,7 @@ export default function Hero() {
           </div>
 
           <p className="text-gray-400 text-lg max-w-xl leading-relaxed">
-            Software engineer with hands-on experience across AI/ML projects, AI training,
+            Software engineer with 1.5+ years of combined hands-on experience across AI/ML projects, AI training,
             video annotation, and full-stack development. I build practical tools with Python,
             React, and language models.
           </p>
