@@ -115,7 +115,7 @@ export default function Experience() {
         {/* Certificates */}
         <div className="mt-20">
           <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-3">
-            <span className="text-purple-400">🏆</span> Certificates
+            <span className="text-purple-400">🏆</span> Certifications
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
