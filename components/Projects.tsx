@@ -2,46 +2,55 @@ import { Github } from 'lucide-react'
 
 const projects = [
   {
+    title: "EvalForge AI",
+    emoji: "🧪",
+    description: "Human-in-the-loop evaluation platform for AI customer-support responses about orders, delivery, returns, and refunds in English, Hindi, and Hinglish. In development.",
+    tech: ["LLM Evaluation", "Human Review", "Evaluation Workflows"],
+    github: "https://github.com/CODEBRAKERBOYY/evalforge-ai",
+    date: "In Development",
+    badge: "In Development",
+    highlights: ["Policy-based response evaluation", "Reviewer labels and model comparisons", "Regression checks for accuracy and policy compliance"]
+  },
+  {
     title: "IoT Patient Health Monitor",
     emoji: "🏥",
-    description: "Complete end-to-end IoT health monitoring system. Collects patient vitals via hardware sensors, transmits wirelessly via SIM900A GSM, detects anomalies using Isolation Forest ML model, and displays live readings on a Streamlit dashboard.",
-    tech: ["Python", "Streamlit", "Flask", "ML", "Arduino", "ESP32", "scikit-learn"],
-    github: "https://github.com/CODEBRAKERBOYY",
-    date: "Final Year Project — 2026",
+    description: "Real-time healthcare monitoring system that captures temperature and heart-rate data from sensors and Arduino, streams readings to ThingSpeak, and uses machine-learning analysis to flag abnormal patterns.",
+    tech: ["Arduino Uno", "ESP8266", "C++", "ThingSpeak API", "Machine Learning"],
+    github: "https://github.com/CODEBRAKERBOYY/IoT-Based-patient-Monitoring-System-using-sensor-Arduino-and-Machine-learning-",
+    date: "Oct 2025 – Apr 2026",
     badge: "🏆 Final Year Project",
     highlights: [
-      "Real-time vitals: BPM, SpO₂, Body Temp, Humidity",
-      "Isolation Forest ML — 90%+ anomaly detection",
-      "SMS alerts via SIM900A GSM every 30 seconds",
-      "Live cloud IoT dashboard with charts"
+      "Captures body temperature and heart-rate data",
+      "Streams sensor readings to ThingSpeak",
+      "Applies ML-based abnormal-pattern analysis"
     ]
   },
   {
     title: "Greenhouse Tracker",
     emoji: "🌱",
-    description: "AI-powered job tracking platform with REST APIs for authentication, application management, and analytics. Integrated LLM APIs for resume analysis and cover letter generation.",
-    tech: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Groq API"],
-    github: "https://github.com/CODEBRAKERBOYY",
-    date: "Feb 2026 – Mar 2026",
+    description: "MERN job application tracker with secure authentication, CRUD workflows, application status tracking, and responsive analytics dashboards. Also includes LLM-based resume matching and cover-letter generation.",
+    tech: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Recharts", "Groq API", "OpenAI API"],
+    github: "https://github.com/CODEBRAKERBOYY/Greenhouse-Tracker",
+    date: "2026",
     badge: "",
     highlights: [
-      "REST APIs for auth & analytics",
-      "LLM-powered resume analysis",
-      "Real-time dashboard with charts"
+      "Secure JWT authentication and CRUD workflows",
+      "Application status tracking and analytics dashboards",
+      "Resume matching and cover-letter generation with Groq Llama 3.3 / OpenAI APIs"
     ]
   },
   {
     title: "Blackbox Recruiter",
     emoji: "🤖",
-    description: "AI-powered resume screening system using Llama 3.3 70B for JD matching and ATS optimization. Implemented prompt engineering with structured JSON outputs for sub-3s real-time analysis.",
-    tech: ["React", "Groq API", "Llama 3.3 70B", "Tailwind CSS", "Vercel"],
-    github: "https://github.com/CODEBRAKERBOYY",
-    date: "Jan 2026",
+    description: "AI resume analyzer that screens resumes against job descriptions, identifies ATS match scores and skill gaps, and produces strengths and rewrite suggestions.",
+    tech: ["React", "Vite", "Tailwind CSS", "Groq API", "Llama 3.3 70B", "Vercel"],
+    github: "https://github.com/CODEBRAKERBOYY/blackbox-recruiter",
+    date: "Jan 2026 – Feb 2026",
     badge: "",
     highlights: [
-      "Llama 3.3 70B for JD matching",
-      "Sub-3s real-time analysis",
-      "PDF/TXT upload support"
+      "Compares resumes with job descriptions",
+      "Surfaces match scores, skill gaps, and strengths",
+      "Returns structured analysis in under 3 seconds"
     ]
   },
   {
@@ -49,7 +58,7 @@ const projects = [
     emoji: "🗺️",
     description: "AI-driven system that extracts key concepts across domains using NLP and Sentence Transformer embeddings. Created an interactive cross-domain knowledge graph using NetworkX + PyVis.",
     tech: ["Python", "spaCy", "Sentence-Transformers", "NetworkX", "PyVis", "Streamlit"],
-    github: "https://github.com/CODEBRAKERBOYY",
+    github: "https://github.com/CODEBRAKERBOYY/Knowmap-cross-domain-knowledge-mapping-using-AI",
     date: "Sep 2025 – Nov 2025",
     badge: "🏢 Infosys Internship",
     highlights: [
@@ -61,16 +70,26 @@ const projects = [
   {
     title: "Glaucoma Detection Model",
     emoji: "👁️",
-    description: "ViT-based glaucoma classifier achieving 90%+ accuracy. Improved preprocessing with CLAHE + normalization to reduce false positives. Utilized TPU acceleration to cut training time.",
+    description: "Vision Transformer-based retinal-image classifier for glaucoma detection, with preprocessing improvements and TPU-accelerated training.",
     tech: ["Python", "PyTorch", "ViT-B16", "OpenCV", "Google Colab"],
-    github: "https://github.com/CODEBRAKERBOYY",
+    github: "https://github.com/CODEBRAKERBOYY/Glaucoma-Detection-Model",
     date: "Apr 2024 – Jun 2024",
     badge: "",
     highlights: [
-      "90%+ accuracy",
       "CLAHE preprocessing",
-      "TPU acceleration — 30 min training"
+      "Normalization to improve prediction quality",
+      "Used TPU acceleration to reduce training time to under 30 minutes"
     ]
+  },
+  {
+    title: "AI Chatbot",
+    emoji: "💬",
+    description: "Python chatbot built with Hugging Face BlenderBot, organized in a clean application structure with dependency-managed deployment.",
+    tech: ["Python", "Streamlit", "Hugging Face", "BlenderBot"],
+    github: "https://github.com/CODEBRAKERBOYY/AI-Chatbot",
+    date: "2026",
+    badge: "",
+    highlights: ["Conversational interface with BlenderBot", "Streamlit application", "Dependency-managed deployment workflow"]
   }
 ]
 
@@ -105,6 +124,8 @@ export default function Projects() {
                 <a
                   href={project.github}
                   target="_blank"
+                  rel="noreferrer"
+                  aria-label={`View ${project.title} on GitHub`}
                   className="p-2 bg-white/5 hover:bg-white/10 rounded-full border border-white/10 hover:border-purple-500 transition"
                 >
                   <Github size={16} />
@@ -154,6 +175,7 @@ export default function Projects() {
           <a
             href="https://github.com/CODEBRAKERBOYY"
             target="_blank"
+            rel="noreferrer"
             className="inline-flex items-center gap-2 border border-white/20 hover:border-purple-500 text-white px-8 py-3 rounded-full font-medium transition"
           >
             <Github size={20} />
