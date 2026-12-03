@@ -84,7 +84,7 @@ export default function Skills() {
           </div>
           <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:border-purple-500/50 transition">
             <p className="text-3xl font-bold text-purple-400">9</p>
-            <p className="text-gray-400 mt-1">Certificates</p>
+            <p className="text-gray-400 mt-1">Certifications</p>
           </div>
         </div>
 
