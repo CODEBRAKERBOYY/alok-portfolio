@@ -36,7 +36,7 @@ export default function About() {
               </div>
               <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
                 <p className="text-2xl font-bold text-purple-400">9</p>
-                <p className="text-gray-400 text-sm">Certificates</p>
+                <p className="text-gray-400 text-sm">Certifications</p>
               </div>
               <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
                 <p className="text-2xl font-bold text-purple-400">1</p>
