@@ -47,6 +47,22 @@ export default function Experience() {
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition">
                   <div className="flex items-start justify-between mb-2">
                     <div>
+                      <h4 className="text-white font-bold text-lg">AI Data Annotator &amp; Evaluator</h4>
+                      <p className="text-purple-400 font-medium">Outlier</p>
+                    </div>
+                    <span className="text-gray-500 text-sm bg-white/5 px-3 py-1 rounded-full">Remote</span>
+                  </div>
+                  <p className="text-gray-500 text-sm mb-3">Oct 2026 · 1 mo</p>
+                  <ul className="space-y-2">
+                    <li className="text-gray-400 text-sm">Completed AI data annotation and evaluation tasks for Project Aether, following project guidelines and maintaining accuracy and consistency.</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="relative">
+                <div className="absolute -left-10 w-4 h-4 bg-purple-500/70 rounded-full border-4 border-black"></div>
+                <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-purple-500/50 transition">
+                  <div className="flex items-start justify-between mb-2">
+                    <div>
                       <h4 className="text-white font-bold text-lg">Video Annotator</h4>
                       <p className="text-purple-400 font-medium">Atlas Capture</p>
                     </div>
