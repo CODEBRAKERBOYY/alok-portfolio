@@ -76,6 +76,14 @@ export default function ProblemSolving() {
           </div>
         </div>
 
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-6 mb-8">
+          <h3 className="text-xl font-bold text-white mb-3">Open-Source Contributions</h3>
+          <p className="text-gray-400 leading-relaxed">
+            GitHub profile badges include <span className="text-purple-300">Pull Shark, Pair Extraordinaire, YOLO, and Quickdraw</span>,
+            along with Hacktoberfest participation.
+          </p>
+        </div>
+
         {/* GitHub Contribution Graph Only */}
         <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
           <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-3">
