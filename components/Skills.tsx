@@ -3,32 +3,32 @@ export default function Skills() {
     {
       title: "Languages",
       emoji: "💻",
-      skills: ["Python", "JavaScript", "C++", "C", "Java", "TypeScript"]
+      skills: ["Python", "C++", "C", "Java", "JavaScript", "PHP", "HTML", "OOP"]
     },
     {
       title: "Frontend",
       emoji: "🎨",
-      skills: ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]
+      skills: ["React", "Tailwind CSS", "HTML", "CSS"]
     },
     {
-      title: "Backend",
+      title: "Web & Backend",
       emoji: "⚙️",
-      skills: ["Node.js", "Express.js", "REST API", "Flask"]
+      skills: ["Node.js", "Express.js", "REST APIs", "Streamlit", "Vercel", "Flask"]
     },
     {
       title: "AI / ML",
       emoji: "🤖",
-      skills: ["PyTorch", "TensorFlow", "LLMs", "RAG", "Hugging Face", "spaCy", "Sentence Transformers", "OpenCV"]
+      skills: ["PyTorch", "TensorFlow", "Hugging Face Transformers", "Sentence Transformers", "spaCy", "OpenCV", "LLM Evaluation", "RLHF", "RAG", "Prompt Engineering", "Groq API"]
     },
     {
-      title: "Database",
-      emoji: "🗄️",
-      skills: ["MongoDB", "MySQL"]
+      title: "Data & Quality",
+      emoji: "📊",
+      skills: ["SQL", "NumPy", "Pandas", "Data Analytics", "Data Science", "Data Annotation", "Data Engineering", "Quality Assurance", "Code Review", "Debugging", "Test Cases", "Rubric Design"]
     },
     {
       title: "Tools & DevOps",
       emoji: "🛠️",
-      skills: ["Git", "GitHub", "Postman", "Jupyter", "Vercel", "Streamlit", "CI/CD","AWS", "Azure"]
+      skills: ["Git", "GitHub", "Postman", "Jupyter", "Google Colab", "VS Code", "CI/CD", "TPU", "Linux", "Ubuntu", "macOS", "MongoDB", "MySQL", "FAISS", "JWT"]
     }
   ]
 
@@ -83,8 +83,8 @@ export default function Skills() {
             <p className="text-gray-400 mt-1">eLitmus pH Test</p>
           </div>
           <div className="bg-white/5 border border-white/10 rounded-2xl p-6 text-center hover:border-purple-500/50 transition">
-            <p className="text-3xl font-bold text-purple-400">6+</p>
-            <p className="text-gray-400 mt-1">Certificates</p>
+            <p className="text-3xl font-bold text-purple-400">9</p>
+            <p className="text-gray-400 mt-1">Certifications</p>
           </div>
         </div>
 

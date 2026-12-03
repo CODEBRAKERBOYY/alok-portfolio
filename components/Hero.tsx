@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import { Github, Linkedin, Mail } from 'lucide-react'
 import Image from 'next/image'
 
-const titles = ["Full Stack Developer", "AI Engineer", "ML Engineer", "Problem Solver"]
+const titles = ["AI Trainer", "AI / ML Engineer", "Software Engineer", "Problem Solver"]
 
 export default function Hero() {
   const [currentTitle, setCurrentTitle] = useState(0)
@@ -37,7 +37,7 @@ export default function Hero() {
 
           <div className="inline-flex items-center gap-2 bg-green-500/10 border border-green-500/30 text-green-400 text-sm px-4 py-2 rounded-full">
             <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-            Open to Work
+            Currently working as an AI Trainer at Mercor
           </div>
 
           <div>
@@ -53,16 +53,14 @@ export default function Hero() {
           </div>
 
           <p className="text-gray-400 text-lg max-w-xl leading-relaxed">
-            Final year CS student at PSIT Kanpur. Building AI-powered full stack apps.
-            Passionate about LLMs, RAG pipelines and solving real world problems with code.
+            Software engineer with 1.5+ years of combined hands-on experience across AI/ML projects, AI training,
+            video annotation, and full-stack development. I build practical tools with Python,
+            React, and language models.
           </p>
 
           <div className="flex flex-wrap gap-4">
             <a href="#projects" className="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-full font-medium transition">
               View Projects
-            </a>
-            <a href="/Alok_Yadav.pdf" download className="border border-white/20 hover:border-purple-500 text-white px-6 py-3 rounded-full font-medium transition">
-              Download CV
             </a>
           </div>
 
